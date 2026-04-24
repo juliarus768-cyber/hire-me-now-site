@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact Hire Me Now to discuss your hiring needs and get practical recruiting support for your business."
+    />
+    <title>Contact | Hire Me Now</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="contact">
+    <header class="site-header">
+      <div class="container">
+        <div class="nav-shell">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">HM</span>
+            <span>Hire Me Now</span>
+          </a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <nav class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="contact.html" class="button button-sm">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section page-hero">
+        <div class="container narrow">
+          <p class="eyebrow">Contact</p>
+          <h1>Tell us about the role you need to fill.</h1>
+          <p class="lead">
+            Reach out to Hire Me Now for a conversation about your hiring goals, timeline, and the kind of support that
+            would make the biggest difference right now.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-layout">
+          <div class="card contact-card">
+            <h2>Start the conversation</h2>
+            <form class="contact-form" data-contact-form>
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                Company
+                <input type="text" name="company" placeholder="Company name" />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5" placeholder="Tell us about your hiring needs" required></textarea>
+              </label>
+              <button class="button" type="submit">Send Inquiry</button>
+              <p class="form-note" data-form-note aria-live="polite"></p>
+            </form>
+          </div>
+          <aside class="card contact-details">
+            <h2>Contact details</h2>
+            <p>Prefer email or a quick intro message? We're happy to start wherever it's easiest for you.</p>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> hello@hiremenow.com</li>
+              <li><strong>Hours:</strong> Monday to Friday, 9:00 AM to 6:00 PM</li>
+              <li><strong>Response time:</strong> Typically within 1 business day</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-layout">
+        <p>&copy; <span id="current-year"></span> Hire Me Now. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
